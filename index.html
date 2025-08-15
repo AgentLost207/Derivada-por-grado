@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Calculadora de Derivadas</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.9.0/math.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Calculadora de Derivadas</h2>
+
+    <input type="text"  id="funcion" placeholder="f(x)">
+    <input type="number" id="valor"   placeholder="x = a">
+
+    <select id="orden">
+      <option value="1">1° derivada</option>
+      <option value="2">2° derivada</option>
+      <option value="3">3° derivada</option>
+    </select>
+
+    <button onclick="derivar()">Calcular derivada</button>
+
+    <div id="resultado"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
